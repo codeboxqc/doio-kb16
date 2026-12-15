@@ -44,7 +44,8 @@ DOIO kb16b-02 V2 .json KB16-01
    - Confirm the operation
 
 Preview editor
-<img width="1913" height="1077" alt="Untitled" src="https://github.com/user-attachments/assets/be1e9ba4-80d3-41ba-b641-83a9a88507d5" />
+ <img width="1164" height="710" alt="11" src="https://github.com/user-attachments/assets/ab2805ef-ac2c-41a0-9a4a-db32ae9023d4" />
+
 
 
 test working 
